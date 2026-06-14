@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I'm Ricardo, a software developer from Portugal.
+
+While I try to keep my skillset wide, I have a knack for Frontend and Mobile Development, with currently 3 years of experience.
+
+I'm most well versed with Flutter, although been exploring React as well.
+
 <!--
 **Ricardo-Nuno-Leite/Ricardo-Nuno-Leite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
